@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Soporte de Payday Trail: contacto, sincronización entre dispositivos, copias de seguridad y suscripciones.">
+  <title>Soporte · Payday Trail</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f8f6fc; --panel: #fff; --text: #21182d; --muted: #60546e; --link: #64339b; --border: #d7cce3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 1.05rem/1.65 system-ui, sans-serif; }
+    .page { max-width: 52rem; margin: auto; padding: 2rem 1.25rem; }
+    a { color: var(--link); overflow-wrap: anywhere; text-underline-offset: .2em; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--link); outline-offset: 4px; }
+    nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
+    header { margin: 2.5rem 0 1.5rem; }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; margin: .4rem 0 1rem; }
+    h2 { font-size: 1.35rem; line-height: 1.35; }
+    .brand, .muted, footer { color: var(--muted); }
+    .contact { background: var(--panel); border: 1px solid var(--border); border-radius: 1rem; padding: 1.25rem; margin: 1.5rem 0 2rem; }
+    .contact h2 { margin-top: 0; }
+    .email { font-weight: 650; }
+    details { border-bottom: 1px solid var(--border); padding: 1.1rem 0; }
+    summary { cursor: pointer; font-weight: 650; }
+    li + li { margin-top: .5rem; }
+    footer { border-top: 1px solid var(--border); margin-top: 2.5rem; padding-top: 1.25rem; font-size: .9rem; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #160e23; --panel: #211631; --text: #f5eff9; --muted: #c0b1ce; --link: #d7b8ff; --border: #49365b; } }
+  </style>
+</head>
+<body>
+<div class="page">
+  <nav aria-label="Idioma y privacidad">
+    <a href="index.html" lang="es" aria-current="page">Español</a>
+    <a href="en.html" lang="en" hreflang="en">English</a>
+    <a href="../privacy/index.html">Privacidad</a>
+  </nav>
+  <main>
+    <header>
+      <p class="brand">Payday Trail</p>
+      <h1>¿En qué podemos ayudarte?</h1>
+      <p>Ayuda con tus gastos, tus archivos y las funciones de la app.</p>
+    </header>
+    <section class="contact" aria-labelledby="contacto">
+      <h2 id="contacto">Contactar con soporte</h2>
+      <p>Para comunicar un problema, hacer una consulta o proponer una mejora, escribe a:</p>
+      <p class="email"><a href="mailto:ronceromedinajoseramon@gmail.com">ronceromedinajoseramon@gmail.com</a></p>
+      <p>Indica qué intentabas hacer, qué ocurrió, tu dispositivo y las versiones de la app y del sistema. Si adjuntas una captura, oculta los importes, nombres y otros datos personales que no sean necesarios. No hace falta enviar tu archivo financiero ni una copia de seguridad para iniciar una consulta.</p>
+      <p class="muted">El enlace abre tu aplicación de correo. Solo recibimos el mensaje y los adjuntos que decidas enviar.</p>
+    </section>
+    <section aria-labelledby="preguntas">
+      <h2 id="preguntas">Preguntas frecuentes</h2>
+      <details>
+        <summary>¿Necesito una cuenta o conectar mi banco?</summary>
+        <p>No necesitas crear una cuenta de Payday Trail ni facilitar credenciales bancarias. Registras o importas tus movimientos y la app calcula tus resúmenes a partir de esos datos. Los importes mostrados no son una consulta del saldo de tu banco.</p>
+      </details>
+      <details>
+        <summary>¿Cómo uso el mismo archivo en iPhone, iPad y Mac?</summary>
+        <ol>
+          <li>En el dispositivo que contiene tus datos, guarda primero una copia desde <strong>Ajustes → Copias de seguridad</strong>.</li>
+          <li>En <strong>Ajustes → Archivo principal → Crear archivo</strong>, guarda el JSON con tus datos en iCloud Drive.</li>
+          <li>En los otros dispositivos, con acceso al mismo iCloud Drive, abre <strong>Ajustes → Archivo principal → Elegir mi JSON</strong> y selecciona exactamente ese archivo.</li>
+        </ol>
+        <p>Utiliza una versión actualizada de la app en todos tus dispositivos. Cada dispositivo debe elegir el mismo JSON; seleccionar una copia distinta mantiene historiales separados.</p>
+      </details>
+      <details>
+        <summary>¿Por qué un cambio tarda en aparecer en otro dispositivo?</summary>
+        <p>La app guarda los cambios y detecta las actualizaciones que entrega el proveedor de archivos. iCloud Drive se encarga de subir y descargar el archivo; el tiempo depende de su disponibilidad y de la conexión.</p>
+        <p>Comprueba que ambos dispositivos tengan conexión, que el archivo esté disponible en Archivos o Finder y que hayas elegido el mismo JSON. Vuelve a abrir la app. Si sigue sin actualizarse, contacta con soporte indicando si ocurre en una dirección o en ambas.</p>
+        <p>No se garantiza una sincronización instantánea. Si aparece un conflicto entre versiones, revisa las opciones antes de elegir qué datos conservar.</p>
+      </details>
+      <details>
+        <summary>¿Cómo configuro las copias automáticas y sus nombres?</summary>
+        <p>En <strong>Ajustes → Copias de seguridad</strong>, pulsa <strong>Elegir carpeta de copias</strong>, selecciona una carpeta y activa las copias automáticas. Puedes hacer una copia cada cierto número de movimientos nuevos —elige 1 para cada alta— y al cerrar un ciclo de nómina. Las condiciones se pueden combinar.</p>
+        <p>En <strong>Nombre de las copias</strong> puedes personalizar el nombre, la fecha, el separador y la inclusión de hora o dispositivo. La vista previa muestra el resultado; cada ZIP incluye un identificador para evitar sobrescrituras.</p>
+        <p>Estas opciones son gratuitas y se configuran por dispositivo. Editar o borrar movimientos no aumenta el contador. Una operación que añada varios movimientos puede generar una única copia completa. Usa <strong>Hacer copia en esta carpeta</strong> para comprobar el destino.</p>
+      </details>
+      <details>
+        <summary>¿Qué debo tener en cuenta al restaurar una copia?</summary>
+        <p>Restaurar una copia sustituye los datos actuales. Guarda antes una copia del estado que quieras conservar. Los ZIP incluyen datos financieros, deudas, fotos adjuntas y Wrapped guardados; no incluyen tickets pendientes de revisar en Compartir.</p>
+        <p>Las copias no están cifradas por Payday Trail y se conservan hasta que las borres desde Archivos o Finder. Si una copia queda pendiente, la app reintenta guardarla al abrirse. Guardarla en iCloud Drive no confirma que ya haya llegado a otro dispositivo.</p>
+      </details>
+      <details>
+        <summary>Ya pagué Premium o Ultimate y aparece un candado</summary>
+        <p>Comprueba que utilizas la misma cuenta de compras de Apple con la que contrataste la suscripción. Abre una función bloqueada y pulsa <strong>Restaurar compras</strong> en la oferta de suscripción. Comprueba también que la suscripción siga activa.</p>
+        <p>Si el problema continúa, indica a soporte qué plan aparece en las suscripciones de Apple y qué función sigue bloqueada. No envíes contraseñas ni datos de tu tarjeta.</p>
+      </details>
+      <details>
+        <summary>¿Cómo cancelo una suscripción?</summary>
+        <p>Las suscripciones se gestionan con Apple. Consulta <a href="https://support.apple.com/es-es/118428" rel="noreferrer">cómo cancelar una suscripción de Apple</a>. Borrar datos o desinstalar Payday Trail no cancela la suscripción.</p>
+      </details>
+      <details>
+        <summary>¿Dónde encuentro más ayuda dentro de la app?</summary>
+        <p>En <strong>Ajustes</strong> puedes consultar la guía de la app y volver a <strong>Ver primer inicio</strong>. Para conocer cómo se utilizan tus datos, consulta la <a href="../privacy/index.html">política de privacidad</a>.</p>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p>Payday Trail · José Ramón Roncero Medina · España<br>Actualizado el <time datetime="2026-12-08">8 de diciembre de 2026</time>.</p>
+    <p><a href="../privacy/index.html">Política de privacidad</a> · <a href="mailto:ronceromedinajoseramon@gmail.com">Contacto</a></p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Payday Trail support: contact, syncing across devices, backups and subscriptions.">
+  <title>Support · Payday Trail</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f8f6fc; --panel: #fff; --text: #21182d; --muted: #60546e; --link: #64339b; --border: #d7cce3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 1.05rem/1.65 system-ui, sans-serif; }
+    .page { max-width: 52rem; margin: auto; padding: 2rem 1.25rem; }
+    a { color: var(--link); overflow-wrap: anywhere; text-underline-offset: .2em; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--link); outline-offset: 4px; }
+    nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
+    header { margin: 2.5rem 0 1.5rem; }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; margin: .4rem 0 1rem; }
+    h2 { font-size: 1.35rem; line-height: 1.35; }
+    .brand, .muted, footer { color: var(--muted); }
+    .contact { background: var(--panel); border: 1px solid var(--border); border-radius: 1rem; padding: 1.25rem; margin: 1.5rem 0 2rem; }
+    .contact h2 { margin-top: 0; }
+    .email { font-weight: 650; }
+    details { border-bottom: 1px solid var(--border); padding: 1.1rem 0; }
+    summary { cursor: pointer; font-weight: 650; }
+    li + li { margin-top: .5rem; }
+    footer { border-top: 1px solid var(--border); margin-top: 2.5rem; padding-top: 1.25rem; font-size: .9rem; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #160e23; --panel: #211631; --text: #f5eff9; --muted: #c0b1ce; --link: #d7b8ff; --border: #49365b; } }
+  </style>
+</head>
+<body>
+<div class="page">
+  <nav aria-label="Language and privacy">
+    <a href="index.html" lang="es" hreflang="es">Español</a>
+    <a href="en.html" lang="en" aria-current="page">English</a>
+    <a href="../privacy/en.html">Privacy</a>
+  </nav>
+  <main>
+    <header>
+      <p class="brand">Payday Trail</p>
+      <h1>How can we help?</h1>
+      <p>Help with your expenses, files and app features.</p>
+    </header>
+    <section class="contact" aria-labelledby="contact">
+      <h2 id="contact">Contact support</h2>
+      <p>To report a problem, ask a question or suggest an improvement, email:</p>
+      <p class="email"><a href="mailto:ronceromedinajoseramon@gmail.com">ronceromedinajoseramon@gmail.com</a></p>
+      <p>Tell us what you were trying to do, what happened, your device, and your app and operating system versions. If you attach a screenshot, hide amounts, names and other personal details that are not needed. You do not need to send your financial file or a backup to start a support request.</p>
+      <p class="muted">The link opens your email app. We only receive the message and attachments you choose to send.</p>
+    </section>
+    <section aria-labelledby="questions">
+      <h2 id="questions">Frequently asked questions</h2>
+      <details>
+        <summary>Do I need an account or a bank connection?</summary>
+        <p>You do not need to create a Payday Trail account or provide banking credentials. You record or import your transactions, and the app calculates summaries from that information. The amounts shown are not retrieved from your bank balance.</p>
+      </details>
+      <details>
+        <summary>How do I use the same file on iPhone, iPad and Mac?</summary>
+        <ol>
+          <li>On the device containing your data, first save a backup from the app's Settings.</li>
+          <li>In the main file settings, create a JSON containing your data and save it to iCloud Drive.</li>
+          <li>On your other devices, with access to the same iCloud Drive, choose that exact JSON as the main file in the app's Settings.</li>
+        </ol>
+        <p>Use an up-to-date version of the app on all your devices. Each device must select the same JSON; selecting separate copies keeps separate histories.</p>
+      </details>
+      <details>
+        <summary>Why does a change take time to appear on another device?</summary>
+        <p>The app saves changes and detects updates delivered by your file provider. iCloud Drive uploads and downloads the file; the time this takes depends on its availability and your connection.</p>
+        <p>Check that both devices are connected, that the file is available in Files or Finder, and that you have selected the same JSON. Reopen the app. If it still does not update, contact support and tell us whether the issue affects one direction or both.</p>
+        <p>Instant syncing is not guaranteed. If a version conflict appears, review the options before choosing which data to keep.</p>
+      </details>
+      <details>
+        <summary>How do I configure automatic backups and their names?</summary>
+        <p>In the backup settings, choose a backup folder and enable automatic backups. You can back up after a chosen number of new transactions — select 1 for each addition — and when closing a salary cycle. You can combine these conditions.</p>
+        <p>The backup name settings let you customize the name, date, separator, and inclusion of the time or device. A preview shows the result; each ZIP includes an identifier to prevent overwriting other backups.</p>
+        <p>These options are free and configured separately on each device. Editing or deleting transactions does not increase the counter. An operation that adds several transactions may create a single full backup. Use the option to make a backup in the selected folder to check the destination.</p>
+      </details>
+      <details>
+        <summary>What should I know before restoring a backup?</summary>
+        <p>Restoring a backup replaces your current data. First save a backup of any current state you want to keep. ZIP backups include financial data, debts, attached photos and saved Wrapped summaries; they do not include shared receipts awaiting review.</p>
+        <p>Backups are not encrypted by Payday Trail and remain until you delete them in Files or Finder. If a backup is pending, the app retries saving it when opened. Saving it to iCloud Drive does not confirm that it has reached another device.</p>
+      </details>
+      <details>
+        <summary>I paid for Premium or Ultimate, but a feature is locked</summary>
+        <p>Check that you are using the same Apple purchase account you used to subscribe. Open a locked feature and select <strong>Restore purchases</strong> in the subscription offer. Also check that your subscription is still active.</p>
+        <p>If the issue continues, tell support which plan appears in your Apple subscriptions and which feature remains locked. Do not send passwords or card details.</p>
+      </details>
+      <details>
+        <summary>How do I cancel a subscription?</summary>
+        <p>Subscriptions are managed through Apple. See <a href="https://support.apple.com/en-us/118428" rel="noreferrer">how to cancel an Apple subscription</a>. Deleting data or uninstalling Payday Trail does not cancel your subscription.</p>
+      </details>
+      <details>
+        <summary>Where can I find more help in the app?</summary>
+        <p>In <strong>Settings</strong>, you can read the app guide and reopen the first-launch walkthrough. To learn how your data is used, read the <a href="../privacy/en.html">privacy policy</a>.</p>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p>Payday Trail · José Ramón Roncero Medina · Spain<br>Updated <time datetime="2026-12-08">8 December 2026</time>.</p>
+    <p><a href="../privacy/en.html">Privacy policy</a> · <a href="mailto:ronceromedinajoseramon@gmail.com">Contact</a></p>
+  </footer>
+</div>
+</body>
+</html>
